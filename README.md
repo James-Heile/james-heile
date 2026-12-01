@@ -31,7 +31,9 @@ Outside of school and work, I enjoy surfing, playing pickleball with my girlfrie
 - [Prompt Log](prompt-log.md)
 
 ### FX Hedging Project — Scenario 14 (Soybean Merchant)
+- [Case Brief (Stage 1)](docs/briefs/2026-10-21-soybean-merchant-hedge-brief.md)
 - [Model Specification (Stage 2)](capabilities/fx-hedging/spec.md)
+- [Build Audit Analysis (Stage 3)](analysis/2026-10-28-soybean-merchant-build-audit-analysis.md)
 - [FX Hedging Model Workbook (Stages 3–4)](capabilities/fx-hedging/model.xlsx)
 - [Live Market-Data Provenance Memo (Stage 4)](data/2026-11-20-soybean-merchant-market-data-memo.md)
 - [Independent Validation & Spec Retrospective (Stage 5)](analysis/2026-11-21-soybean-merchant-validation-analysis.md)
