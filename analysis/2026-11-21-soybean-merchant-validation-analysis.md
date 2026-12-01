@@ -62,6 +62,8 @@ Running an uncoached fresh LLM against only `spec.md` and the Stage 4 market-dat
 
 ## 4. Appendix: Raw Fresh LLM Prompt & Output
 
+**Tool / Model Used:** Gemini (fresh session, zero prior conversation history or coaching; provided only `spec.md` and `2026-11-20-soybean-merchant-market-data-memo.md`).
+
 ### Prompt Used (Fresh Session, No Coaching)
 > Using only the attached model specification and market-data memo, compute the USD settlement proceeds at t = 182 for all hedging strategies (Unhedged, Forward, Money-Market, Put Option, and Written Call Option) across terminal spot rates S_T of -5%, 0%, and +5% relative to S_0, check Covered Interest Parity, and recommend a hedging strategy for the CFO. Show your step-by-step calculations.
 
